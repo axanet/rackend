@@ -10,7 +10,7 @@ cd "$(dirname "$0")"
 root="$(git rev-parse --show-toplevel)"
 
 # The suite's runner scripts, fetched at a pinned commit (not vendored).
-SUITE_COMMIT=e8bd0c092efb9e19427d97160171d222b8bd9d5b
+SUITE_COMMIT=246b2c14b8562012b02d0ac462d667fe49e1a937
 PLANS=(
   "oidcc-basic-certification-test-plan[server_metadata=discovery][client_registration=static_client]"
   "oidcc-config-certification-test-plan"
